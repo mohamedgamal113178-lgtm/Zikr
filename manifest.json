@@ -1,0 +1,45 @@
+{
+  "name": "ذِكْرُ رَبِّي",
+  "short_name": "ذِكْر",
+  "description": "تطبيق الأذكار والأدعية الإسلامية اليومية",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#040614",
+  "theme_color": "#f5b450",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["lifestyle", "religion"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='38' fill='%23040614'/><text y='.9em' font-size='150' text-anchor='middle' x='96'>🌙</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='100' fill='%23040614'/><text y='.9em' font-size='400' text-anchor='middle' x='256'>🌙</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "أذكار الصباح",
+      "short_name": "الصباح",
+      "description": "أذكار الصباح",
+      "url": "./index.html#morning",
+      "icons": [{ "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><text y='.9em' font-size='80'>☀️</text></svg>", "sizes": "96x96" }]
+    },
+    {
+      "name": "أذكار المساء",
+      "short_name": "المساء",
+      "description": "أذكار المساء",
+      "url": "./index.html#evening",
+      "icons": [{ "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><text y='.9em' font-size='80'>🌙</text></svg>", "sizes": "96x96" }]
+    }
+  ]
+}
